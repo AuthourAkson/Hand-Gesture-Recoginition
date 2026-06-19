@@ -1,0 +1,4 @@
+# 忽略 scripts 下的 models 目录
+/data
+/leapGestRecog
+.idea
